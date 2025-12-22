@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Operating System Junk ---
+.DS_Store
+Thumbs.db
+
+# --- PyTorch & Models (Heavy files) ---
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# --- Data & Logs (Keep these off GitHub) ---
+*.csv
+*.txt
+*.log
+*.zip
+*.tar.gz
+*.pkl
+*.h5
+data/
+results/
+logs/
+slurm-*.out
+
+#User
+imagenet-mini/
+RDM/
+Plots/
+Activations/
+*.key 
+*.pdf
+*.png
+.idea/
